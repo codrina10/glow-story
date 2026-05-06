@@ -1,0 +1,821 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>GlowStory – Platforma ta de Beauty & Skincare</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+<!-- ══════════════ HEADER ══════════════ -->
+<header class="site-header" id="site-header">
+  <div class="header-inner container">
+    <div class="logo">
+      <span class="logo-icon">✦</span>
+      <span class="logo-text">GlowStory</span>
+    </div>
+
+    <nav class="main-nav" id="main-nav">
+      <a href="#" class="nav-link active" data-page="home">Acasă</a>
+      <a href="#" class="nav-link" data-page="blog">Blog</a>
+      <a href="#" class="nav-link" data-page="products">Produse</a>
+      <a href="#" class="nav-link" data-page="routines">Rutine</a>
+      <a href="#" class="nav-link" data-page="despre">Despre</a>
+      <a href="#" class="nav-link" data-page="contact">Contact</a>
+      <a href="#" class="nav-link nav-profile" data-page="profil">
+        <span class="nav-avatar" id="nav-avatar">A</span>
+        <span id="nav-premium-badge" class="nav-premium-badge hidden">✦</span>
+      </a>
+    </nav>
+
+    <div class="header-actions">
+      <div class="search-wrapper">
+        <input type="text" id="global-search" placeholder="Caută produse…" class="search-input" />
+        <span class="search-icon">⌕</span>
+      </div>
+      <button class="hamburger" id="hamburger" aria-label="Meniu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<!-- ══════════════ PAGES ══════════════ -->
+<main id="app">
+
+  <!-- ══════════════════════════════════════
+       PAGE: ACASĂ (Landing Page)
+       Structură cerută seminar:
+       1. Hero  2. Beneficii  3. Cum funcționează
+       4. Pentru cine  5. Mini-credibilitate  6. FAQ
+       ══════════════════════════════════════ -->
+  <section class="page active" id="page-home">
+
+    <!-- AD BANNER (hidden for premium) -->
+    <div class="ad-banner" id="ad-banner-home">
+      <div class="container ad-inner">
+        <span class="ad-label">Publicitate</span>
+        <p>🛍️ <strong>Reduceri de până la 40%</strong> la produse skincare selectate — Ofertă limitată!</p>
+        <a href="#" class="btn btn-ghost btn-sm">Vezi oferta</a>
+      </div>
+    </div>
+
+    <!-- ① HERO ─────────────────────────────── -->
+    <div class="hero" id="section-hero">
+      <div class="hero-bg"></div>
+      <div class="hero-content container">
+        <p class="hero-eyebrow">✦ Platforma #1 de beauty reviews din România</p>
+        <h1 class="hero-title">Rezolvăm confuzia din<br/><em>skincare pentru tine.</em></h1>
+        <p class="hero-sub">
+          GlowStory îți oferă review-uri reale, rutine testate și recomandări personalizate —
+          ca să știi exact ce produse merită banii tăi.
+        </p>
+        <div class="hero-cta">
+          <button class="btn btn-primary" data-page="blog">Citește articolele →</button>
+          <button class="btn btn-ghost" data-page="products">Explorează produse</button>
+        </div>
+      </div>
+      <div class="hero-shapes">
+        <div class="shape shape-1"></div>
+        <div class="shape shape-2"></div>
+        <div class="shape shape-3"></div>
+      </div>
+    </div>
+
+    <!-- ② BENEFICII ─────────────────────────── -->
+    <section class="section" id="section-beneficii">
+      <div class="container">
+        <div class="section-header centered">
+          <p class="section-eyebrow">De ce GlowStory?</p>
+          <h2 class="section-title">Ce câștigi folosind platforma noastră</h2>
+        </div>
+        <div class="benefits-grid">
+          <div class="benefit-card">
+            <div class="benefit-icon">🔍</div>
+            <h3>Review-uri 100% reale</h3>
+            <p>Nicio recenzie plătită. Toate experiențele sunt postate de utilizatoare reale care au testat produsele.</p>
+          </div>
+          <div class="benefit-card">
+            <div class="benefit-icon">💡</div>
+            <h3>Rutine personalizate</h3>
+            <p>Găsești rutine de dimineață și seară adaptate tipului tău de piele — uscată, grasă, mixtă sau sensibilă.</p>
+          </div>
+          <div class="benefit-card">
+            <div class="benefit-icon">💰</div>
+            <h3>Economisești bani</h3>
+            <p>Înainte să cumperi, afli dacă un produs chiar funcționează. Nu mai riști banii pe produse care nu livrează.</p>
+          </div>
+          <div class="benefit-card">
+            <div class="benefit-icon">🌸</div>
+            <h3>Comunitate de femei</h3>
+            <p>O comunitate caldă unde poți întreba, împărtăși și descoperi skincare fără judecată și fără mituri.</p>
+          </div>
+          <div class="benefit-card">
+            <div class="benefit-icon">⭐</div>
+            <h3>Sistem de rating clar</h3>
+            <p>Fiecare produs are un rating agregat din sute de review-uri reale, ca să compari rapid opțiunile.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ③ CUM FUNCȚIONEAZĂ ───────────────────── -->
+    <section class="section section-tinted" id="section-cum-functioneaza">
+      <div class="container">
+        <div class="section-header centered">
+          <p class="section-eyebrow">Simplu și rapid</p>
+          <h2 class="section-title">Cum funcționează GlowStory</h2>
+        </div>
+        <div class="steps-row">
+          <div class="step-card">
+            <div class="step-circle">1</div>
+            <div class="step-connector"></div>
+            <h3>Caută un produs</h3>
+            <p>Folosește search-ul sau navighează prin categorii: seruri, creme, SPF, măști și mai mult.</p>
+          </div>
+          <div class="step-card">
+            <div class="step-circle">2</div>
+            <div class="step-connector"></div>
+            <h3>Citește review-urile reale</h3>
+            <p>Vezi experiențele altor utilizatoare, rating-ul agregat și dacă produsul se potrivește tipului tău de piele.</p>
+          </div>
+          <div class="step-card">
+            <div class="step-circle">3</div>
+            <div class="step-connector last"></div>
+            <h3>Cumpără informat & adaugă review-ul tău</h3>
+            <p>Iei o decizie corectă, cumperi produsul potrivit, apoi revii să lași propriul tău review pentru comunitate.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ④ PENTRU CINE ────────────────────────── -->
+    <section class="section" id="section-pentru-cine">
+      <div class="container">
+        <div class="section-header centered">
+          <p class="section-eyebrow">Segmentul nostru</p>
+          <h2 class="section-title">Pentru cine este GlowStory?</h2>
+        </div>
+        <div class="audience-grid">
+          <div class="audience-card">
+            <span class="audience-emoji">👩‍🎓</span>
+            <h4>Beginners în skincare</h4>
+            <p>Dacă abia începi și nu știi de unde să pornești, GlowStory îți oferă rutine simple și ghiduri pas cu pas.</p>
+          </div>
+          <div class="audience-card">
+            <span class="audience-emoji">🧴</span>
+            <h4>Entuziastele beauty</h4>
+            <p>Dacă ești pasionată și vrei să descoperi produse noi, testate de o comunitate cu experiență.</p>
+          </div>
+          <div class="audience-card">
+            <span class="audience-emoji">💸</span>
+            <h4>Cele cu buget limitat</h4>
+            <p>Dacă vrei produse eficiente fără să dai o avere, filtrezi după raport calitate-preț și citești ce a funcționat.</p>
+          </div>
+          <div class="audience-card">
+            <span class="audience-emoji">🌿</span>
+            <h4>Cele cu piele sensibilă</h4>
+            <p>Dacă pielea ta reacționează des, găsești review-uri specifice pentru piele sensibilă și produse dermatologic testate.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ⑤ MINI-CREDIBILITATE ─────────────────── -->
+    <section class="credibility-strip" id="section-credibilitate">
+      <div class="container">
+        <div class="cred-inner">
+          <div class="cred-item">
+            <strong>„Am economisit 3 luni de teste și bani"</strong>
+            <span>— testată cu 12 utilizatoare pilot în 2024</span>
+          </div>
+          <div class="cred-divider"></div>
+          <div class="cred-stats">
+            <div class="cred-stat"><strong>94%</strong><span>au găsit un produs potrivit în primele 10 minute</span></div>
+            <div class="cred-stat"><strong>87%</strong><span>ar recomanda platforma unui prieten</span></div>
+            <div class="cred-stat"><strong>5★</strong><span>rating mediu din mini-chestionarul de feedback</span></div>
+          </div>
+          <div class="cred-divider"></div>
+          <div class="cred-item">
+            <strong>„Exact ce lipsea în comunitatea beauty din România"</strong>
+            <span>— feedback colectat în faza de testare</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ⑥ FAQ ───────────────────────────────── -->
+    <section class="section" id="section-faq">
+      <div class="container faq-container">
+        <div class="section-header centered">
+          <p class="section-eyebrow">Întrebări frecvente</p>
+          <h2 class="section-title">FAQ</h2>
+        </div>
+        <div class="faq-list">
+          <div class="faq-item">
+            <button class="faq-question" data-faq="1">
+              <span>Review-urile sunt verificate? Pot fi plătite?</span>
+              <span class="faq-arrow">↓</span>
+            </button>
+            <div class="faq-answer" id="faq-1">
+              <p>Nu. GlowStory nu acceptă recenzii plătite sau sponsorizate. Toate review-urile sunt postate de utilizatoare reale care și-au cumpărat singure produsele. Nu există colaborări cu branduri în schimbul review-urilor pozitive — principiul nostru de bază este transparența totală față de comunitate.</p>
+            </div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-question" data-faq="2">
+              <span>Pot adăuga și eu un review? Este gratuit?</span>
+              <span class="faq-arrow">↓</span>
+            </button>
+            <div class="faq-answer" id="faq-2">
+              <p>Da, absolut! GlowStory este gratuit 100%. Orice utilizatoare se poate înregistra și posta review-uri, rutine sau recomandări. Cu cât contribuie mai mult comunitatea, cu atât platforma devine mai valoroasă pentru toate. Navighează la secțiunea <strong>Blog</strong> sau <strong>Produse</strong> și apasă „Adaugă review".</p>
+            </div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-question" data-faq="3">
+              <span>Cum știu ce produse se potrivesc tipului meu de piele?</span>
+              <span class="faq-arrow">↓</span>
+            </button>
+            <div class="faq-answer" id="faq-3">
+              <p>Fiecare review menționează tipul de piele al utilizatoarei, astfel poți filtra și vedea doar experiențele relevante pentru tine. În plus, secțiunea <strong>Rutine</strong> include ghiduri specifice pentru piele uscată, grasă, mixtă și sensibilă, cu produse recomandate pas cu pas.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="faq-cta">
+          <p>Mai ai întrebări? Scrie-ne direct.</p>
+          <button class="btn btn-primary" data-page="contact">Contactează-ne →</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Produse populare preview -->
+    <section class="section section-tinted">
+      <div class="container">
+        <div class="section-header">
+          <h2 class="section-title">Produse Populare</h2>
+          <button class="btn btn-link" data-page="products">Vezi toate →</button>
+        </div>
+        <div class="products-grid" id="home-products-grid"></div>
+      </div>
+    </section>
+
+  </section><!-- /home -->
+
+  <!-- ── PAGE: PRODUCTS ── -->
+  <section class="page" id="page-products">
+    <div class="page-hero container">
+      <h1 class="page-title">Produse <em>Skincare</em></h1>
+      <p class="page-sub">Descoperă produse testate și iubite de comunitatea noastră.</p>
+    </div>
+
+    <div class="container">
+      <!-- Filters -->
+      <div class="filters-bar">
+        <div class="filter-group">
+          <label>Categorie</label>
+          <div class="filter-pills" id="category-filter">
+            <button class="pill active" data-cat="all">Toate</button>
+            <button class="pill" data-cat="cleanser">Demachiant</button>
+            <button class="pill" data-cat="serum">Ser</button>
+            <button class="pill" data-cat="moisturizer">Cremă</button>
+            <button class="pill" data-cat="spf">SPF</button>
+            <button class="pill" data-cat="mask">Mască</button>
+          </div>
+        </div>
+        <div class="filter-group">
+          <label>Rating minim</label>
+          <div class="filter-pills" id="rating-filter-products">
+            <button class="pill active" data-min="0">Toate</button>
+            <button class="pill" data-min="4">4+ ★</button>
+            <button class="pill" data-min="4.5">4.5+ ★</button>
+          </div>
+        </div>
+        <div class="search-inline">
+          <input type="text" id="products-search" placeholder="Filtrează după nume…" class="search-input-sm" />
+        </div>
+      </div>
+
+      <div class="products-grid" id="products-grid"></div>
+      <p class="no-results hidden" id="products-no-results">Niciun produs găsit.</p>
+    </div>
+  </section><!-- /products -->
+
+  <!-- ── PAGE: BLOG ── -->
+  <section class="page" id="page-blog">
+    <div class="page-hero container">
+      <h1 class="page-title">Blog <em>GlowStory</em></h1>
+      <p class="page-sub">Articole despre skincare, rutine și produse — scrise pentru tine.</p>
+    </div>
+
+    <div class="container">
+      <!-- Filter bar -->
+      <div class="filters-bar">
+        <div class="filter-group">
+          <label>Filtrează după rating review</label>
+          <div class="filter-pills" id="rating-filter-reviews">
+            <button class="pill active" data-min="0">Toate</button>
+            <button class="pill" data-min="3">3+ ★</button>
+            <button class="pill" data-min="4">4+ ★</button>
+            <button class="pill" data-min="5">5 ★</button>
+          </div>
+        </div>
+        <button class="btn btn-primary" id="open-review-form-btn">+ Adaugă review</button>
+      </div>
+
+      <!-- ══ ARTICOL 1: Problema ══ -->
+      <article class="blog-article" id="articol-1">
+        <div class="blog-article-header">
+          <span class="blog-cat-tag">Educație skincare</span>
+          <h2 class="blog-article-title">De ce ne copleșește skincare-ul? Problema reală din spatele raftului cu produse</h2>
+          <div class="blog-meta">
+            <div class="reviewer-avatar" style="background:linear-gradient(135deg,#e8b4b8,#d4878e)">A</div>
+            <div>
+              <strong>Alexandra Popescu</strong>
+              <span class="blog-date">· 10 Martie 2025 · 5 min citire</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="blog-article-body">
+          <p class="blog-lead">Stai în fața unui raft cu 200 de produse de față, citești 15 ingrediente pe care nu le înțelegi și pleci acasă cu ceva care îți promite că îți va „transforma" pielea în 7 zile. Sună familiar?</p>
+
+          <h3>De ce se întâmplă asta?</h3>
+          <p>Industria beauty generează miliarde de dolari anual exact din această confuzie. Cu cât știi mai puțin, cu atât cumperi mai mult. Algoritmii de social media îți arată constant produse noi, influencerii promovează câte 3-4 produse pe săptămână, iar fiecare brand îți promite că ale lui sunt „revoluționare".</p>
+          <p>Rezultatul? Skincare anxiety — anxietatea că nu faci suficient, că nu ai produsele corecte, că rutina ta este greșită. Conform unui studiu intern realizat cu 50 de utilizatoare beta ale GlowStory, <strong>78% dintre femei</strong> au declarat că se simt copleșite de cantitatea de informații contradictorii despre skincare.</p>
+
+          <h3>Cui i se întâmplă cel mai des?</h3>
+          <p>Profilul cel mai afectat este al femeilor între 18-35 de ani, active pe Instagram și TikTok, care consumă mult conținut beauty. Paradoxul expert descris de Barry Schwartz se aplică perfect: cu cât ai mai multe opțiuni, cu atât ești mai puțin mulțumită cu decizia finală.</p>
+          <p>O altă categorie puternic afectată: femeile cu piele sensibilă sau cu probleme (acnee, rozacee, hiperpigmentare) care au testat zeci de produse fără rezultate clare și acum nu mai știu cui să creadă.</p>
+
+          <h3>Ce se poate face?</h3>
+          <p>Soluția nu este mai multă informație — este informație mai bună, mai sinceră și mai relevantă pentru tine specific. Review-urile reale, de la femei cu același tip de piele și aceleași preocupări, valorează infinit mai mult decât orice reclamă.</p>
+          <p>Asta este exact problema pe care GlowStory vrea să o rezolve.</p>
+
+          <div class="blog-cta-inline">
+            <p>✦ Ești copleșită de opțiuni? Descoperă produsele filtrate după tipul tău de piele.</p>
+            <button class="btn btn-primary" data-page="products">Explorează produsele →</button>
+          </div>
+        </div>
+
+        <div class="blog-article-footer">
+          <span class="blog-tag-pill">skincare</span>
+          <span class="blog-tag-pill">educație</span>
+          <span class="blog-tag-pill">beauty anxiety</span>
+        </div>
+      </article>
+
+      <!-- ══ ARTICOL 2: Soluția ══ -->
+      <article class="blog-article" id="articol-2">
+        <div class="blog-article-header">
+          <span class="blog-cat-tag best">Ghid practic</span>
+          <h2 class="blog-article-title">Cum arată o rutină de skincare corectă în 2025? Pași, produse și ordinea exactă</h2>
+          <div class="blog-meta">
+            <div class="reviewer-avatar" style="background:linear-gradient(135deg,#c8a96e,#eedbb0;color:#3d2b2b)">M</div>
+            <div>
+              <strong>Maria Dumitrescu</strong>
+              <span class="blog-date">· 5 Martie 2025 · 7 min citire</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="blog-article-body">
+          <p class="blog-lead">Nu ai nevoie de 15 produse. Nu ai nevoie de cele mai scumpe branduri. Ai nevoie de produsele corecte, în ordinea corectă, aplicate cu consecvență. Atât.</p>
+
+          <h3>Pasul 1 – Curățare (obligatoriu dimineața și seara)</h3>
+          <p>Cel mai subapreciat pas din skincare. Dacă ai un cleanser care curăță eficient fără să îți dezechilibreze bariera cutanată, ești deja cu un pas înaintea majorității. Recomandăm un cleanser cu pH 4.5-5.5, fără sulfați agresivi.</p>
+          <p><strong>Produse testate de comunitatea GlowStory:</strong> CeraVe Foaming Cleanser (piele grasă/mixtă), La Roche-Posay Toleriane Hydrating Cleanser (piele uscată/sensibilă).</p>
+
+          <h3>Pasul 2 – Tratament activ (ser)</h3>
+          <p>Aici vine magia. Serurile sunt concentrate și fac diferența reală. Regulă simplă: <strong>dimineața — vitamina C</strong> (antioxidant, luminozitate), <strong>seara — retinol sau niacinamidă</strong> (reînnoire celulară, pori).</p>
+          <p>Beginners: începeți cu niacinamida — este tolerată de aproape toate tipurile de piele, nu irită și livrează rezultate vizibile în 4-6 săptămâni.</p>
+
+          <h3>Pasul 3 – Hidratare</h3>
+          <p>Chiar și pielea grasă are nevoie de hidratare. Lipsa ei duce la supraproducție de sebum. Alegeți o cremă potrivită tipului vostru de piele și aplicați-o pe pielea ușor umedă (tehnica „damp skin") pentru o absorbție mai bună.</p>
+
+          <h3>Pasul 4 – SPF (doar dimineața — non-negociabil)</h3>
+          <p>SPF-ul este singurul produs anti-aging dovedit științific. Fără SPF, orice ser cu vitamina C sau retinol pe care îl cumpărați este parțial inutil — soarele degradează colagenul mai rapid decât orice produs îl poate reconstrui.</p>
+          <p>Minim SPF 30, reaplicat la fiecare 2 ore dacă stați afară. Recomandarea comunității: <strong>La Roche-Posay Anthelios SPF 50+</strong> — textură ușoară, fără alb, funcționează sub makeup.</p>
+
+          <h3>Exemplu de rutină completă (5 minute)</h3>
+          <div class="blog-routine-preview">
+            <div class="brp-item"><span>☀️ Dimineață</span><p>Cleanser → Vitamina C ser → Hidratant → SPF</p></div>
+            <div class="brp-item"><span>🌙 Seară</span><p>Demachiere dublă → Niacinamidă/Retinol → Cremă de noapte</p></div>
+          </div>
+
+          <div class="blog-cta-inline">
+            <p>✦ Vrei rutina completă pas cu pas, cu temporizator inclus?</p>
+            <button class="btn btn-primary" data-page="routines">Vezi Rutinele →</button>
+          </div>
+        </div>
+
+        <div class="blog-article-footer">
+          <span class="blog-tag-pill">rutine</span>
+          <span class="blog-tag-pill">ghid</span>
+          <span class="blog-tag-pill">SPF</span>
+          <span class="blog-tag-pill">retinol</span>
+        </div>
+      </article>
+
+      <!-- ══ Review-uri utilizatoare ══ -->
+      <div class="blog-reviews-section">
+        <div class="section-header">
+          <h3 class="section-title" style="font-size:1.8rem">Review-uri comunitate</h3>
+          <button class="btn btn-link" id="open-review-form-btn-2">+ Adaugă review</button>
+        </div>
+        <div class="reviews-blog" id="reviews-blog"></div>
+      </div>
+    </div>
+
+    <!-- Add Review Modal -->
+    <div class="modal-overlay hidden" id="review-modal">
+      <div class="modal">
+        <button class="modal-close" id="close-review-modal">✕</button>
+        <h3 class="modal-title">Adaugă Review</h3>
+        <div class="form-group">
+          <label>Titlu review</label>
+          <input type="text" id="r-title" placeholder="ex: Cel mai bun ser cu vitamina C!" />
+        </div>
+        <div class="form-group">
+          <label>Produs</label>
+          <input type="text" id="r-product" placeholder="Numele produsului" />
+        </div>
+        <div class="form-group">
+          <label>Rating</label>
+          <div class="star-picker" id="star-picker">
+            <span class="star-pick" data-val="1">★</span>
+            <span class="star-pick" data-val="2">★</span>
+            <span class="star-pick" data-val="3">★</span>
+            <span class="star-pick" data-val="4">★</span>
+            <span class="star-pick" data-val="5">★</span>
+          </div>
+          <input type="hidden" id="r-rating" value="0" />
+        </div>
+        <div class="form-group">
+          <label>Experiența ta</label>
+          <textarea id="r-text" rows="4" placeholder="Povestește-ne experiența ta cu acest produs…"></textarea>
+        </div>
+        <button class="btn btn-primary full-width" id="submit-review-btn">Trimite review</button>
+        <p class="form-note">* Recenziile sunt simulate și nu sunt salvate permanent.</p>
+      </div>
+    </div>
+  </section><!-- /blog -->
+
+  <!-- ── PAGE: ROUTINES ── -->
+  <section class="page" id="page-routines">
+    <div class="page-hero container">
+      <h1 class="page-title">Rutine de <em>Skincare</em></h1>
+      <p class="page-sub">Pași simpli pentru o piele sănătoasă și luminoasă.</p>
+    </div>
+
+    <div class="container">
+      <!-- AD BANNER (hidden for premium) -->
+      <div class="ad-banner ad-banner-inline" id="ad-banner-routines">
+        <span class="ad-label">Publicitate</span>
+        <p>✨ Descoperă noua gamă de seruri cu retinol — acum cu 25% reducere!</p>
+        <button class="btn btn-ghost btn-sm" onclick="this.closest('.ad-banner').style.display='none'">✕ Închide</button>
+      </div>
+
+      <div class="routines-toggle">
+        <button class="routine-tab active" data-routine="morning">☀️ Rutina de Dimineață</button>
+        <button class="routine-tab" data-routine="evening">🌙 Rutina de Seară</button>
+        <button class="routine-tab premium-tab" data-routine="personalized">✦ Rutine Personalizate</button>
+      </div>
+
+      <div class="routine-panel active" id="routine-morning"></div>
+      <div class="routine-panel hidden" id="routine-evening"></div>
+
+      <!-- Rutine Personalizate — PREMIUM ONLY -->
+      <div class="routine-panel hidden" id="routine-personalized">
+        <!-- Locked state (shown to free users) -->
+        <div class="premium-gate" id="gate-routines">
+          <div class="premium-gate-inner">
+            <div class="gate-icon">✦</div>
+            <h3>Rutine Personalizate</h3>
+            <p>Recomandări detaliate adaptate tipului tău de piele, vârstei și obiectivelor tale skincare. Protocoale avansate cu ingrediente active, doze și frecvență optimă.</p>
+            <ul class="gate-features">
+              <li>✓ Rutină personalizată după tipul de piele</li>
+              <li>✓ Protocoale anti-aging, anti-acnee, anti-pete</li>
+              <li>✓ Ghid de layering avansat</li>
+              <li>✓ Recomandări actualizate lunar</li>
+            </ul>
+            <button class="btn btn-premium" data-page="profil">✦ Unlock your glow — Upgrade la Premium</button>
+          </div>
+        </div>
+        <!-- Unlocked state (shown to premium users) -->
+        <div class="premium-content hidden" id="content-personalized-routines">
+          <div class="premium-content-header">
+            <span class="premium-badge-large">✦ PREMIUM</span>
+            <h3>Rutinele tale personalizate, Alexandra</h3>
+            <p>Bazate pe profilul tău: piele mixtă, 25 ani, obiectiv: luminozitate & pori</p>
+          </div>
+          <div class="personalized-routines-grid" id="personalized-routines-grid"></div>
+        </div>
+      </div>
+
+      <div class="routines-tips">
+        <h3>Sfaturi esențiale</h3>
+        <div class="tips-grid" id="tips-grid"></div>
+      </div>
+    </div>
+  </section><!-- /routines -->
+
+  <!-- ── PAGE: PROFIL ── -->
+  <section class="page" id="page-profil">
+
+    <!-- Profile Header -->
+    <div class="profile-header" id="profile-header-section">
+      <div class="container profile-header-inner">
+        <div class="avatar">
+          <div class="avatar-circle" id="profile-avatar-circle">A</div>
+          <div class="avatar-badge" id="profile-avatar-badge">✦</div>
+        </div>
+        <div class="profile-info">
+          <div class="profile-name-row">
+            <h2>Alexandra Popescu</h2>
+            <span class="premium-badge-inline hidden" id="profile-premium-badge">✦ Premium</span>
+          </div>
+          <p class="profile-handle">@alex_glow · Membră din Ianuarie 2024</p>
+          <div class="profile-stats">
+            <span><strong>12</strong> Review-uri</span>
+            <span><strong id="fav-count">0</strong> Favorite</span>
+            <span><strong>3</strong> Rutine</span>
+          </div>
+        </div>
+        <!-- Premium upgrade / status card -->
+        <div class="premium-status-card" id="premium-status-card">
+          <!-- FREE state -->
+          <div id="free-state-card">
+            <p class="psc-label">Contul tău</p>
+            <p class="psc-plan">Free</p>
+            <p class="psc-desc">Upgrade pentru acces la toate funcționalitățile GlowStory.</p>
+            <button class="btn btn-premium pulse" id="upgrade-btn">
+              <span>✨</span> Unlock your glow — Upgrade la Premium
+            </button>
+          </div>
+          <!-- PREMIUM state -->
+          <div id="premium-state-card" class="hidden">
+            <div class="psc-premium-active">
+              <span class="psc-crown">👑</span>
+              <div>
+                <p class="psc-label">Contul tău</p>
+                <p class="psc-plan premium-gold">✦ Premium Activ</p>
+                <p class="psc-desc">Ai acces la toate funcționalitățile exclusive.</p>
+              </div>
+            </div>
+            <button class="btn btn-outline-muted" id="downgrade-btn">Renunță la Premium</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Premium Features Showcase (shown when FREE) -->
+    <div class="premium-showcase" id="premium-showcase">
+      <div class="container">
+        <div class="showcase-header">
+          <h3>✦ Ce primești cu GlowStory Premium</h3>
+          <p>Un singur upgrade, experiența completă.</p>
+        </div>
+        <div class="showcase-grid">
+          <div class="showcase-item">
+            <span class="si-icon">🎯</span>
+            <div>
+              <strong>Rutine Personalizate</strong>
+              <p>Protocoale avansate adaptate tipului tău de piele, vârstei și obiectivelor tale.</p>
+              <span class="si-tag">Exclusiv Premium</span>
+            </div>
+          </div>
+          <div class="showcase-item">
+            <span class="si-icon">⭐</span>
+            <div>
+              <strong>Review-uri Exclusive</strong>
+              <p>Acces la review-uri detaliate de la experți în dermatologie și beauty profesioniști.</p>
+              <span class="si-tag">Exclusiv Premium</span>
+            </div>
+          </div>
+          <div class="showcase-item">
+            <span class="si-icon">♥</span>
+            <div>
+              <strong>Salvare Favorite</strong>
+              <p>Salvează orice produs la favorite și creează-ți colecții personale de skincare.</p>
+              <span class="si-tag">Exclusiv Premium</span>
+            </div>
+          </div>
+          <div class="showcase-item">
+            <span class="si-icon">🚫</span>
+            <div>
+              <strong>Fără Reclame</strong>
+              <p>Experiență curată, fără bannere publicitare, în toate secțiunile platformei.</p>
+              <span class="si-tag">Exclusiv Premium</span>
+            </div>
+          </div>
+          <div class="showcase-item">
+            <span class="si-icon">✦</span>
+            <div>
+              <strong>Badge Premium în Review-uri</strong>
+              <p>Badge-ul „✦ Premium" apare lângă numele tău în toate review-urile postate.</p>
+              <span class="si-tag">Exclusiv Premium</span>
+            </div>
+          </div>
+          <div class="showcase-item">
+            <span class="si-icon">📊</span>
+            <div>
+              <strong>Statistici Avansate</strong>
+              <p>Vezi câte produse ai testat, progresul rutinelor tale și recomandări personalizate lunar.</p>
+              <span class="si-tag">Exclusiv Premium</span>
+            </div>
+          </div>
+        </div>
+        <div class="showcase-cta">
+          <button class="btn btn-premium btn-lg pulse" id="upgrade-btn-2">
+            ✨ Unlock your glow — Upgrade la Premium
+          </button>
+          <p class="showcase-note">Simulat · Nicio plată reală nu este procesată</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Profile Tabs -->
+    <div class="container profile-body">
+      <div class="profile-tabs">
+        <button class="ptab active" data-tab="tab-my-reviews">Review-urile mele</button>
+        <button class="ptab" data-tab="tab-favorites">♥ Favorite <span class="ptab-premium-lock" id="fav-lock">🔒</span></button>
+        <button class="ptab" data-tab="tab-stats">Statistici <span class="ptab-premium-lock" id="stats-lock">🔒</span></button>
+      </div>
+
+      <!-- My Reviews -->
+      <div class="ptab-content active" id="tab-my-reviews">
+        <div class="reviews-blog" id="profile-reviews-list"></div>
+      </div>
+
+      <!-- Favorites (premium gated) -->
+      <div class="ptab-content hidden" id="tab-favorites">
+        <div class="premium-gate" id="gate-favorites">
+          <div class="premium-gate-inner">
+            <div class="gate-icon">♥</div>
+            <h3>Produse Favorite</h3>
+            <p>Salvează produse pe care le iubești, vrei să le încerci sau vrei să le recumperi. Creează colecții personalizate.</p>
+            <ul class="gate-features">
+              <li>✓ Salvare nelimitată de produse</li>
+              <li>✓ Organizare pe colecții</li>
+              <li>✓ Notificări când prețul scade</li>
+            </ul>
+            <button class="btn btn-premium" id="upgrade-btn-fav">✦ Unlock your glow — Upgrade la Premium</button>
+          </div>
+        </div>
+        <div class="premium-content hidden" id="content-favorites">
+          <div class="premium-content-header">
+            <span class="premium-badge-large">✦ PREMIUM</span>
+            <h3>Produsele tale favorite</h3>
+          </div>
+          <div class="products-grid" id="favorites-grid"></div>
+          <p class="favorites-empty hidden" id="favorites-empty">Nu ai adăugat încă niciun produs la favorite. Apasă ♥ pe orice produs!</p>
+        </div>
+      </div>
+
+      <!-- Stats (premium gated) -->
+      <div class="ptab-content hidden" id="tab-stats">
+        <div class="premium-gate" id="gate-stats">
+          <div class="premium-gate-inner">
+            <div class="gate-icon">📊</div>
+            <h3>Statisticile Tale Skincare</h3>
+            <p>Urmărește progresul rutinelor tale, produsele testate și recomandările personalizate bazate pe istoricul tău.</p>
+            <ul class="gate-features">
+              <li>✓ Istoric produse testate</li>
+              <li>✓ Progres rutine lunare</li>
+              <li>✓ Recomandări AI personalizate</li>
+            </ul>
+            <button class="btn btn-premium" id="upgrade-btn-stats">✦ Unlock your glow — Upgrade la Premium</button>
+          </div>
+        </div>
+        <div class="premium-content hidden" id="content-stats">
+          <div class="premium-content-header">
+            <span class="premium-badge-large">✦ PREMIUM</span>
+            <h3>Statisticile tale</h3>
+          </div>
+          <div class="stats-dashboard" id="stats-dashboard"></div>
+        </div>
+      </div>
+    </div>
+
+  </section><!-- /profil -->
+
+  <!-- ── PAGE: DESPRE ── -->
+  <section class="page" id="page-despre">
+    <div class="page-hero container">
+      <h1 class="page-title">Despre <em>GlowStory</em></h1>
+      <p class="page-sub">Cine suntem și de ce am creat această platformă.</p>
+    </div>
+    <div class="container despre-body">
+      <div class="despre-grid">
+        <div class="despre-text">
+          <h2>Misiunea noastră</h2>
+          <p>GlowStory s-a născut dintr-o frustrare reală: prea multe produse, prea puține review-uri oneste și prea multă confuzie în lumea skincare din România.</p>
+          <p>Credem că fiecare femeie merită să știe exact ce cumpără, să citească experiențe reale și să ia decizii informate — fără să fie bombardată de reclame sau review-uri plătite.</p>
+          <h2>Valorile noastre</h2>
+          <div class="valori-list">
+            <div class="valoare"><span>✦</span><div><strong>Transparență totală</strong><p>Nicio recenzie plătită. Nicio colaborare ascunsă cu branduri.</p></div></div>
+            <div class="valoare"><span>✦</span><div><strong>Comunitate înainte de profit</strong><p>Construim pentru utilizatoare, nu pentru advertiseri.</p></div></div>
+            <div class="valoare"><span>✦</span><div><strong>Știință, nu mituri</strong><p>Promovăm informații bazate pe dermatologie, nu tendințe virale.</p></div></div>
+          </div>
+        </div>
+        <div class="despre-stats-card">
+          <h3>GlowStory în cifre</h3>
+          <div class="dstat"><strong>1 240+</strong><span>Produse recenzate</span></div>
+          <div class="dstat"><strong>3 800+</strong><span>Review-uri reale</span></div>
+          <div class="dstat"><strong>620+</strong><span>Rutine publicate</span></div>
+          <div class="dstat"><strong>2024</strong><span>Anul fondării</span></div>
+          <button class="btn btn-primary" style="margin-top:24px;width:100%" data-page="contact">Contactează echipa →</button>
+        </div>
+      </div>
+    </div>
+  </section><!-- /despre -->
+
+  <!-- ── PAGE: CONTACT ── -->
+  <section class="page" id="page-contact">
+    <div class="page-hero container">
+      <h1 class="page-title">Contact <em>&amp; Feedback</em></h1>
+      <p class="page-sub">Suntem bucuroase să auzim de la tine.</p>
+    </div>
+    <div class="container contact-body">
+      <div class="contact-grid">
+        <div class="contact-info">
+          <h3>Cum ne poți contacta</h3>
+          <div class="contact-item"><span class="contact-icon">📧</span><div><strong>Email</strong><p>hello@glowstory.ro</p></div></div>
+          <div class="contact-item"><span class="contact-icon">📸</span><div><strong>Instagram</strong><p>@glowstory.ro</p></div></div>
+          <div class="contact-item"><span class="contact-icon">📌</span><div><strong>Pinterest</strong><p>pinterest.com/glowstory</p></div></div>
+          <div class="contact-item"><span class="contact-icon">⏰</span><div><strong>Program răspuns</strong><p>Luni – Vineri, 10:00 – 18:00</p></div></div>
+        </div>
+        <div class="contact-form-card">
+          <h3>Trimite-ne un mesaj</h3>
+          <div class="form-group">
+            <label>Numele tău</label>
+            <input type="text" id="c-name" placeholder="ex: Maria Ionescu" />
+          </div>
+          <div class="form-group">
+            <label>Email</label>
+            <input type="email" id="c-email" placeholder="email@tău.ro" />
+          </div>
+          <div class="form-group">
+            <label>Subiect</label>
+            <input type="text" id="c-subject" placeholder="ex: Colaborare / Feedback / Întrebare" />
+          </div>
+          <div class="form-group">
+            <label>Mesajul tău</label>
+            <textarea id="c-message" rows="5" placeholder="Scrie-ne orice…"></textarea>
+          </div>
+          <button class="btn btn-primary full-width" id="contact-submit">Trimite mesajul →</button>
+          <p class="form-note">* Formularul este simulat. Niciun date nu sunt trimise.</p>
+        </div>
+      </div>
+    </div>
+  </section><!-- /contact -->
+
+</main>
+
+<!-- ══════════════ FOOTER ══════════════ -->
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <div class="footer-brand">
+      <span class="logo-icon">✦</span>
+      <span class="logo-text">GlowStory</span>
+      <p>Real reviews. Real glow.</p>
+    </div>
+    <div class="footer-links">
+      <h4>Navigare</h4>
+      <a href="#" data-page="home">Acasă</a>
+      <a href="#" data-page="blog">Blog</a>
+      <a href="#" data-page="products">Produse</a>
+      <a href="#" data-page="routines">Rutine</a>
+      <a href="#" data-page="despre">Despre</a>
+      <a href="#" data-page="contact">Contact</a>
+      <a href="#" data-page="profil">Profil</a>
+    </div>
+    <div class="footer-links">
+      <h4>Comunitate</h4>
+      <a href="#">Instagram</a>
+      <a href="#">Pinterest</a>
+      <a href="#">Newsletter</a>
+    </div>
+    <div class="footer-newsletter">
+      <h4>Newsletter</h4>
+      <p>Primești sfaturi skincare săptămânal.</p>
+      <div class="newsletter-form">
+        <input type="email" placeholder="email@tău.ro" />
+        <button class="btn btn-primary">→</button>
+      </div>
+    </div>
+  </div>
+  <div class="footer-bottom container">
+    <p>© 2025 GlowStory. Creat cu ♥ pentru comunitatea beauty.</p>
+  </div>
+</footer>
+
+<!-- Toast notification -->
+<div class="toast hidden" id="toast"></div>
+
+<script src="app.js"></script>
+</body>
+</html>
